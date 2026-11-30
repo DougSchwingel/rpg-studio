@@ -1,0 +1,48 @@
+:root {
+  /* Typography */
+  --font-display: 'Cinzel', serif;
+  --font-body: 'Poppins', sans-serif;
+
+  /* Background */
+  --bg-primary: #121214;
+  --bg-secondary: #19191c;
+  --bg-surface: #222226;
+  --bg-input: #2a2a2e;
+
+  /* Borders */
+  --border-color: #38383e;
+
+  /* Text */
+  --text-primary: #f2f2f3;
+  --text-secondary: #a1a1aa;
+  --text-disabled: #626269;
+
+  /* Accent */
+  --accent: #c62828;
+  --accent-hover: #e53935;
+  --accent-active: #991b1b;
+  --accent-text: #ffffff;
+
+  /* Status */
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+  --info: #3b82f6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-primary);
+  font-family: var(--font-body);
+  color: var(--text-primary);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}

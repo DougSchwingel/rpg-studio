@@ -1,0 +1,284 @@
+.home {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+
+  background-size: 48px 48px;
+  background-attachment: fixed;
+  min-height: calc(100vh - 73px);
+}
+
+.hero {
+  max-width: 1440px;
+  min-height: 60vh;
+
+  margin: 0 auto;
+  padding: 64px 48px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 80px;
+}
+
+.hero-image {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image::before {
+  content: '';
+  position: absolute;
+
+  width: 130%;
+  aspect-ratio: 1;
+
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--accent) 15%, transparent),
+    transparent 65%
+  );
+
+  z-index: -1;
+  pointer-events: none;
+}
+
+.hero-decoration {
+  position: absolute;
+  width: 90%;
+  max-width: 620px;
+  aspect-ratio: 1;
+
+  fill: none;
+  stroke: var(--text-secondary);
+  stroke-width: 0.7;
+  opacity: 0.15;
+
+  z-index: -1;
+  pointer-events: none;
+  mask-image: radial-gradient(circle, black 55%, transparent 72%);
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+}
+
+.hero-tag {
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.hero-content h1 {
+  font-family: var(--font-display);
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.hero-content p {
+  color: var(--text-secondary);
+  font-size: 18px;
+
+  line-height: 1.8;
+  max-width: 600px;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.hero-actions a {
+  padding: 14px 28px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.hero-button-primary {
+  background-color: var(--accent);
+  color: var(--accent-text);
+  border: 1px solid var(--accent);
+}
+
+.hero-button-primary:hover {
+  background-color: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+
+.hero-button-secondary {
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.hero-button-secondary:hover {
+  background-color: var(--bg-surface);
+  border-color: var(--text-secondary);
+}
+
+.features {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 80px 48px;
+
+  scroll-margin-top: 73px;
+}
+
+.features-heading {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.features-heading h2 {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 600;
+  margin: 16px 0;
+}
+
+.features-heading p {
+  color: var(--text-secondary);
+  font-size: 16px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.about {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 64px 48px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+  scroll-margin-top: 73px;
+}
+
+.about h2 {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 600;
+  margin: 20px 0;
+}
+
+.about p {
+  max-width: 720px;
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 8px 0;
+}
+
+.about a {
+  margin-top: 24px;
+  padding: 14px 28px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 48px 24px;
+    gap: 32px;
+    text-align: center;
+  }
+
+  .hero-content h1 {
+    font-size: 36px;
+  }
+
+  .hero-content p {
+    font-size: 15px;
+    margin: 0 auto;
+  }
+
+  .hero-tag {
+    font-size: 11px;
+  }
+
+  .hero-actions {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .hero-actions a {
+    padding: 12px 18px;
+    font-size: 12px;
+  }
+
+  .hero-image img {
+    max-width: 260px;
+  }
+
+  .hero-decoration {
+    width: 100%;
+    max-width: 340px;
+  }
+
+  .hero-image::before {
+    width: 100%;
+  }
+
+  .features {
+    padding: 48px 24px;
+  }
+
+  .features-heading {
+    margin-bottom: 32px;
+  }
+
+  .features-heading h2 {
+    font-size: 28px;
+  }
+
+  .features-heading p {
+    font-size: 14px;
+  }
+
+  .features-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .about {
+    padding: 48px 24px;
+  }
+
+  .about h2 {
+    font-size: 28px;
+  }
+
+  .about p {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .features-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
