@@ -1,6 +1,7 @@
-import './Header.css'
 import { useState } from 'react'
 import { Menu, X } from 'lucide-react'
+
+import './Header.css'
 
 function Header() {
   const [menuOpen, setMenuOpen] = useState(false)

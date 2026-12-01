@@ -1,0 +1,15 @@
+.logo-decoration {
+  position: absolute;
+  width: 100%;
+  aspect-ratio: 1;
+
+  fill: none;
+  stroke: var(--text-secondary);
+  stroke-width: 0.7;
+  opacity: 0.15;
+
+  mask-image: radial-gradient(circle, black 55%, transparent 72%);
+
+  z-index: -1;
+  pointer-events: none;
+}

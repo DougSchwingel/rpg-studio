@@ -46,20 +46,9 @@
   pointer-events: none;
 }
 
-.hero-decoration {
-  position: absolute;
+.hero-image .logo-decoration {
   width: 90%;
   max-width: 620px;
-  aspect-ratio: 1;
-
-  fill: none;
-  stroke: var(--text-secondary);
-  stroke-width: 0.7;
-  opacity: 0.15;
-
-  z-index: -1;
-  pointer-events: none;
-  mask-image: radial-gradient(circle, black 55%, transparent 72%);
 }
 
 .hero-image img {
